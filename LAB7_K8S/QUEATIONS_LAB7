@@ -1,0 +1,41 @@
+Lambda function 
+-----------------
+1-make event driven system if file added to s3 bucket it will send email through SNS
+
+2-make ec2 by lambda function 
+
+3-make lambda to stop ec2 on specific time and run it again after 5 min 
+
+4-run lambda to take dump from database running on private server and send dump to s3 bucket make this action run priodically every 5 min using eventbridge
+
+5-run lambda function to send all public ips of you server to email 
+
+
+
+Lambda function & Api gateway
+----------------------------
+create backend or any app in lambda fucntion 
+
+use Api gateway to trigger lambda function 
+
+test url if you see you application from your brawser 
+
+
+ECS
+----------
+Create ECS cluster and using ECS fargate or Autoscaling group to scale ec2 inside ecs
+
+then deploy service containes 3 task and attach it with lb , try access it public 
+
+
+
+
+EKS
+----
+Create public EKS cluster then try to acces for it from your laptop
+
+bouns lab: try create Private EKS cluster try to access it 
+
+
+
+
